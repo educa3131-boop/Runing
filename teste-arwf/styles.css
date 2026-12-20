@@ -49,7 +49,11 @@ button { padding: 11px 16px; border: 0; border-radius: 10px; background: #5267d9
 button:hover { background: #4053be; }
 button.secondary { background: #eef1f6; color: #344054; }
 button.secondary:hover { background: #e2e7ef; }
+.simulation { margin-top: 28px; padding: 20px; border: 1px solid #e4e9f0; border-radius: 14px; background: #f8f9fc; }
+.simulation h2 { margin: 0 0 8px; font-size: 1.1rem; }
+.simulation > p:not(.status) { margin: 0; font-size: .9rem; }
 .status { min-height: 24px; margin: 18px 0 0; color: #344054 !important; font-size: .92rem; }
+button:disabled { cursor: not-allowed; opacity: .55; }
 .note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid #edf0f4; font-size: .85rem; }
 
 @media (max-width: 420px) { .actions { flex-direction: column; } }

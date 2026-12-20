@@ -1,6 +1,6 @@
 # Teste de abertura de link
 
-Pequena página estática para abrir **um único link por clique**. Não há abertura automática, temporizador, repetição de pedidos ou limite artificial de abas.
+Pequena página estática para abrir **um único link por clique** e simular ciclos automáticos localmente. A simulação atualiza um contador a cada 20 segundos até você parar; não abre abas nem envia pedidos externos.
 
 ## Como usar
 

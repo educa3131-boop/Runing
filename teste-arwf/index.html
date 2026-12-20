@@ -22,8 +22,18 @@
       </div>
     </form>
 
+    <section class="simulation" aria-labelledby="simulation-title">
+      <h2 id="simulation-title">Simulação automática</h2>
+      <p>Executa um contador local a cada 20 segundos. Não abre abas nem envia pedidos ao site.</p>
+      <div class="actions">
+        <button id="start-simulation" type="button">Iniciar simulação</button>
+        <button class="secondary" id="stop-simulation" type="button" disabled>Parar</button>
+      </div>
+      <p id="simulation-status" class="status" role="status" aria-live="polite">Simulação parada. Ciclos: 0</p>
+    </section>
+
     <p id="status" class="status" role="status" aria-live="polite">Nenhum link aberto.</p>
-    <p class="note">Esta demonstração não abre abas automaticamente nem repete pedidos. Use somente com autorização.</p>
+    <p class="note">Use apenas sites que controla ou para os quais tem autorização. A simulação é local e não gera tráfego.</p>
   </main>
   <script src="abrir.js"></script>
 </body>
