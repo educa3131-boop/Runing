@@ -23,17 +23,17 @@
     </form>
 
     <section class="simulation" aria-labelledby="simulation-title">
-      <h2 id="simulation-title">Simulação automática</h2>
-      <p>Executa um contador local a cada 20 segundos. Não abre abas nem envia pedidos ao site.</p>
+      <h2 id="simulation-title">Teste automático controlado</h2>
+      <p>Reutiliza uma única aba, com pelo menos 60 segundos entre visitas. Cada execução pára automaticamente após 20 ciclos; também pode pará-la antes.</p>
       <div class="actions">
-        <button id="start-simulation" type="button">Iniciar simulação</button>
-        <button class="secondary" id="stop-simulation" type="button" disabled>Parar</button>
+        <button id="start-automatic" type="button">Iniciar teste</button>
+        <button class="secondary" id="stop-automatic" type="button" disabled>Parar</button>
       </div>
-      <p id="simulation-status" class="status" role="status" aria-live="polite">Simulação parada. Ciclos: 0</p>
+      <p id="automatic-status" class="status" role="status" aria-live="polite">Teste parado. Visitas: 0 de 20.</p>
     </section>
 
     <p id="status" class="status" role="status" aria-live="polite">Nenhum link aberto.</p>
-    <p class="note">Use apenas sites que controla ou para os quais tem autorização. A simulação é local e não gera tráfego.</p>
+    <p class="note">Use apenas num site seu ou com autorização explícita. O teste reutiliza uma aba, espera 60 segundos entre visitas e tem um limite de 20 visitas por execução.</p>
   </main>
   <script src="abrir.js"></script>
 </body>

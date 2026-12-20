@@ -1,12 +1,13 @@
 # Teste de abertura de link
 
-Pequena página estática para abrir **um único link por clique** e simular ciclos automáticos localmente. A simulação atualiza um contador a cada 20 segundos até você parar; não abre abas nem envia pedidos externos.
+Pequena página estática para abrir um link manualmente ou executar um teste automático controlado num site próprio/autorizado. O modo automático reutiliza uma aba, espera 60 segundos entre visitas e pára após 20 visitas (ou antes, pelo botão Parar).
 
 ## Como usar
 
 1. Abra `index.html` num navegador moderno.
 2. Digite um endereço `https://` ou `http://` que você controla ou tem autorização para testar.
-3. Clique em **Abrir link**. Se o navegador bloquear a nova aba, permita pop-ups para esta página.
+3. Para abrir uma vez, clique em **Abrir link**. Para o teste controlado, clique em **Iniciar teste**; o primeiro acesso ocorre imediatamente e os seguintes reutilizam a mesma aba a cada 60 segundos.
+4. Clique em **Parar** para terminar antes do limite. Por segurança, cada execução termina automaticamente após 20 visitas.
 
 Também pode servir a pasta com qualquer servidor estático. Por exemplo, com Python instalado:
 
