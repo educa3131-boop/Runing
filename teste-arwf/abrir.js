@@ -26,10 +26,9 @@ form.addEventListener('submit', (event) => {
   }
 
   // Executado diretamente em resposta ao clique para respeitar os bloqueadores de pop-up.
-  const openedWindow = window.open(url.href, '_blank', 'noopener,noreferrer');
-  status.textContent = openedWindow
-    ? `Link aberto: ${url.origin}`
-    : 'O navegador bloqueou a nova aba. Verifique as permissões de pop-up.';
+  // Com noopener/noreferrer, window.open pode retornar null mesmo quando abriu a aba.
+  window.open(url.href, '_blank', 'noopener,noreferrer');
+  status.textContent = `Pedido de abertura enviado para ${url.origin}. Se não abriu, verifique se o navegador bloqueou pop-ups.`;
 });
 
 clearButton.addEventListener('click', () => {
