@@ -3,38 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="refresh" content="0; url=/">
   <title>Teste de abertura de link</title>
-  <link rel="stylesheet" href="styles.css">
+  <script>window.location.replace('/');</script>
 </head>
 <body>
-  <main class="card">
-    <p class="eyebrow">DEMO LOCAL</p>
-    <h1>Abrir um link</h1>
-    <p>Insira um endereço que você controla ou tem autorização para testar. O botão abre uma única aba, apenas quando clicado.</p>
-
-    <form id="open-form">
-      <label for="target-url">Endereço do site</label>
-      <input id="target-url" name="target-url" type="url" placeholder="https://exemplo.com" autocomplete="url" required>
-      <div class="actions">
-        <button type="submit">Abrir link</button>
-        <button class="secondary" id="clear-button" type="button">Limpar</button>
-      </div>
-    </form>
-
-    <section class="simulation" aria-labelledby="simulation-title">
-      <h2 id="simulation-title">Teste automático controlado</h2>
-      <p>Reutiliza uma única aba, com pelo menos 60 segundos entre visitas. Cada execução pára automaticamente após 20 ciclos; também pode pará-la antes.</p>
-      <div class="actions">
-        <button id="start-automatic" type="button">Iniciar teste</button>
-        <button class="secondary" id="stop-automatic" type="button" disabled>Parar</button>
-      </div>
-      <p id="automatic-status" class="status" role="status" aria-live="polite">Teste parado. Visitas: 0 de 20.</p>
-    </section>
-
-    <p id="status" class="status" role="status" aria-live="polite">Nenhum link aberto.</p>
-    <p class="note">Use apenas num site seu ou com autorização explícita. O teste reutiliza uma aba, espera 60 segundos entre visitas e tem um limite de 20 visitas por execução.</p>
-  </main>
-  <script src="abrir.js"></script>
+  <p>O ficheiro principal está na raiz. <a href="/">Abrir a página principal</a>.</p>
 </body>
 </html>

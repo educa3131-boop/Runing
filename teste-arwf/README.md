@@ -4,18 +4,15 @@ Pequena página estática para abrir um link manualmente ou executar um teste au
 
 ## Como usar
 
-1. Abra `index.html` num navegador moderno.
-2. Digite um endereço `https://` ou `http://` que você controla ou tem autorização para testar.
+1. Sirva a raiz do projeto com qualquer servidor estático. Por exemplo, com Python instalado, execute na raiz do repositório:
+
+   ```bash
+   python -m http.server 8000
+   ```
+
+2. Abra `http://localhost:8000` e digite um endereço `https://` ou `http://` que você controla ou tem autorização para testar.
 3. Para abrir uma vez, clique em **Abrir link**. Para o teste controlado, clique em **Iniciar teste**; o primeiro acesso ocorre imediatamente e os seguintes reutilizam a mesma aba a cada 60 segundos.
 4. Clique em **Parar** para terminar antes do limite. Por segurança, cada execução termina automaticamente após 20 visitas.
-
-Também pode servir a pasta com qualquer servidor estático. Por exemplo, com Python instalado:
-
-```bash
-python -m http.server 8000
-```
-
-Depois abra `http://localhost:8000`.
 
 ## Segurança e uso responsável
 
