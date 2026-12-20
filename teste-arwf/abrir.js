@@ -1,0 +1,33 @@
+const form = document.querySelector('#open-form');
+const urlInput = document.querySelector('#target-url');
+const status = document.querySelector('#status');
+const clearButton = document.querySelector('#clear-button');
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  let url;
+  try {
+    url = new URL(urlInput.value.trim());
+  } catch {
+    status.textContent = 'Insira um endereço válido.';
+    return;
+  }
+
+  if (!['http:', 'https:'].includes(url.protocol)) {
+    status.textContent = 'Por segurança, só são aceitos endereços HTTP ou HTTPS.';
+    return;
+  }
+
+  // Executado diretamente em resposta ao clique para respeitar os bloqueadores de pop-up.
+  const openedWindow = window.open(url.href, '_blank', 'noopener,noreferrer');
+  status.textContent = openedWindow
+    ? `Link aberto: ${url.origin}`
+    : 'O navegador bloqueou a nova aba. Verifique as permissões de pop-up.';
+});
+
+clearButton.addEventListener('click', () => {
+  form.reset();
+  status.textContent = 'Nenhum link aberto.';
+  urlInput.focus();
+});

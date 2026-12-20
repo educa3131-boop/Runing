@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Teste de abertura de link</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">DEMO LOCAL</p>
+    <h1>Abrir um link</h1>
+    <p>Insira um endereço que você controla ou tem autorização para testar. O botão abre uma única aba, apenas quando clicado.</p>
+
+    <form id="open-form">
+      <label for="target-url">Endereço do site</label>
+      <input id="target-url" name="target-url" type="url" placeholder="https://exemplo.com" autocomplete="url" required>
+      <div class="actions">
+        <button type="submit">Abrir link</button>
+        <button class="secondary" id="clear-button" type="button">Limpar</button>
+      </div>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite">Nenhum link aberto.</p>
+    <p class="note">Esta demonstração não abre abas automaticamente nem repete pedidos. Use somente com autorização.</p>
+  </main>
+  <script src="abrir.js"></script>
+</body>
+</html>
